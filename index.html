@@ -3,515 +3,1369 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PlayaByte | Cámaras de Seguridad y Soporte IT — Playa del Carmen</title>
-  <meta name="description" content="Instalación de cámaras CCTV, redes empresariales y soporte IT en Playa del Carmen y Cancún. Respuesta en 24 horas. +100 clientes satisfechos. ¡Cotiza gratis!">
-  
-  <!-- SEO Técnico -->
+  <title>PlayaByte | Tecnología, Seguridad y Energía Solar — Playa del Carmen</title>
+  <meta name="description" content="Instalación de cámaras CCTV, paneles solares, instalación eléctrica y soporte IT en Playa del Carmen y Riviera Maya. Respuesta en 24 horas. ¡Cotiza gratis!">
   <link rel="canonical" href="https://playa-byte-web.vercel.app/">
 
-  <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
+  <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://playa-byte-web.vercel.app/">
-  <meta property="og:title" content="PlayaByte | Cámaras de Seguridad y Soporte IT — Playa del Carmen">
-  <meta property="og:description" content="Instalación de cámaras CCTV, redes empresariales y soporte IT en Playa del Carmen y Cancún. Respuesta en 24 horas. ¡Cotiza gratis!">
-  <meta property="og:image" content="https://playa-byte-web.vercel.app/og-image.jpg">
+  <meta property="og:title" content="PlayaByte | Tecnología, Seguridad y Energía Solar — Playa del Carmen">
+  <meta property="og:description" content="Cámaras CCTV, paneles solares, instalación eléctrica y soporte IT en Riviera Maya.">
   <meta property="og:locale" content="es_MX">
-  <meta property="og:site_name" content="PlayaByte">
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="PlayaByte | Cámaras de Seguridad y Soporte IT — Playa del Carmen">
-  <meta name="twitter:description" content="Instalación de cámaras CCTV, redes empresariales y soporte IT en Playa del Carmen y Cancún.">
-  <meta name="twitter:image" content="https://playa-byte-web.vercel.app/og-image.jpg">
-
-  <!-- Google Analytics 4 — reemplaza G-XXXXXXXXXX con tu Measurement ID real -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
-  </script>
-
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
-  
-  <!-- FontAwesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  
+
   <style>
+    /* ── VARIABLES ─────────────────────────────────────── */
     :root {
-      --primary: #0A2647;
-      --secondary: #144272;
-      --accent: #2C74B3;
-      --light: #E8F1F8;
-      --white: #FFFFFF;
-      --success: #25D366;
-      --warning: #FF6B35;
-      --text-dark: #1A1A2E;
-      --text-light: #666666;
-      --shadow: 0 4px 20px rgba(0,0,0,0.1);
-      --shadow-hover: 0 8px 30px rgba(0,0,0,0.15);
+      --navy:    #050d1a;
+      --deep:    #091525;
+      --blue:    #0d2137;
+      --accent:  #2E86DE;
+      --cyan:    #48CAE4;
+      --solar:   #F4A261;
+      --green:   #25D366;
+      --cream:   #e8f0f8;
+      --muted:   #7a8fa8;
+      --border:  rgba(46,134,222,.18);
+      --glow:    rgba(46,134,222,.35);
     }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { font-family: 'Inter', sans-serif; color: var(--text-dark); line-height: 1.6; overflow-x: hidden; }
-    h1, h2, h3, h4 { font-family: 'Poppins', sans-serif; font-weight: 700; }
-    a { text-decoration: none; color: inherit; }
-    img { max-width: 100%; height: auto; }
-    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-    .btn { display: inline-block; padding: 14px 32px; border-radius: 8px; font-weight: 600; font-size: 1rem; cursor: pointer; transition: all 0.3s ease; border: none; text-align: center; }
-    .btn-primary { background: var(--accent); color: var(--white); }
-    .btn-primary:hover { background: var(--secondary); transform: translateY(-2px); box-shadow: var(--shadow-hover); }
-    .btn-whatsapp { background: var(--success); color: var(--white); }
-    .btn-whatsapp:hover { background: #1ebc57; transform: translateY(-2px); }
-    .section { padding: 80px 0; }
-    .section-title { text-align: center; margin-bottom: 60px; }
-    .section-title h2 { font-size: 2.5rem; color: var(--primary); margin-bottom: 16px; }
-    .section-title p { font-size: 1.1rem; color: var(--text-light); max-width: 600px; margin: 0 auto; }
-    header { background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: fixed; width: 100%; top: 0; z-index: 1000; }
-    nav { display: flex; justify-content: space-between; align-items: center; padding: 20px; max-width: 1200px; margin: 0 auto; }
-    .logo { font-size: 1.8rem; font-weight: 700; color: var(--primary); font-family: 'Poppins', sans-serif; }
-    .logo span { color: var(--accent); }
-    .nav-links { display: flex; gap: 32px; list-style: none; }
-    .nav-links a { font-weight: 500; color: var(--text-dark); transition: color 0.3s; }
-    .nav-links a:hover { color: var(--accent); }
-    .mobile-menu-btn { display: none; font-size: 1.5rem; cursor: pointer; color: var(--primary); }
-    .hero { background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); padding: 160px 0 100px; color: var(--white); position: relative; overflow: hidden; }
-    .hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="2"/></svg>'); background-size: 100px 100px; opacity: 0.3; }
-    .hero-content { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; position: relative; z-index: 1; }
-    .hero-text h1 { font-size: 3.5rem; line-height: 1.2; margin-bottom: 24px; }
-    .hero-text .tagline { font-size: 1.3rem; opacity: 0.9; margin-bottom: 32px; font-weight: 400; }
-    .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
-    .hero-image { display: flex; justify-content: center; align-items: center; }
-    .hero-image img { max-width: 100%; border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
-    .trust-badges { background: var(--light); padding: 40px 0; }
-    .badges-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px; text-align: center; }
-    .badge { padding: 24px; }
-    .badge i { font-size: 2.5rem; color: var(--accent); margin-bottom: 12px; }
-    .badge h3 { font-size: 1.1rem; color: var(--primary); margin-bottom: 8px; }
-    .badge p { color: var(--text-light); font-size: 0.9rem; }
-    .services { background: var(--white); }
-    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px; }
-    .service-card { background: var(--white); border: 2px solid var(--light); border-radius: 16px; padding: 32px; transition: all 0.3s ease; cursor: pointer; }
-    .service-card:hover { border-color: var(--accent); transform: translateY(-8px); box-shadow: var(--shadow-hover); }
-    .service-icon { width: 70px; height: 70px; background: var(--light); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px; }
-    .service-icon i { font-size: 2rem; color: var(--accent); }
-    .service-card h3 { font-size: 1.4rem; color: var(--primary); margin-bottom: 12px; }
-    .service-card p { color: var(--text-light); margin-bottom: 16px; }
-    .service-features { list-style: none; }
-    .service-features li { padding: 8px 0; color: var(--text-dark); font-size: 0.95rem; }
-    .service-features li::before { content: '✓'; color: var(--success); font-weight: bold; margin-right: 8px; }
-    .business-model { background: var(--light); }
-    .model-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; }
-    .model-card { background: var(--white); border-radius: 16px; padding: 40px 32px; text-align: center; transition: all 0.3s ease; position: relative; overflow: hidden; }
-    .model-card.featured { border: 3px solid var(--accent); transform: scale(1.05); }
-    .model-card.featured::before { content: 'MÁS POPULAR'; position: absolute; top: 20px; right: -35px; background: var(--accent); color: var(--white); padding: 5px 40px; transform: rotate(45deg); font-size: 0.8rem; font-weight: 600; }
-    .model-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-hover); }
-    .model-card.featured:hover { transform: scale(1.05) translateY(-8px); }
-    .model-icon { width: 80px; height: 80px; background: var(--light); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; }
-    .model-icon i { font-size: 2.5rem; color: var(--accent); }
-    .model-card h3 { font-size: 1.5rem; color: var(--primary); margin-bottom: 16px; }
-    .model-card p { color: var(--text-light); margin-bottom: 24px; }
-    .model-features { list-style: none; text-align: left; margin-bottom: 32px; }
-    .model-features li { padding: 12px 0; border-bottom: 1px solid var(--light); color: var(--text-dark); }
-    .model-features li:last-child { border-bottom: none; }
-    .model-features li::before { content: '✓'; color: var(--success); font-weight: bold; margin-right: 12px; }
-    .about { background: var(--white); }
-    .about-content { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
-    .about-text h2 { font-size: 2.5rem; color: var(--primary); margin-bottom: 24px; }
-    .about-text p { color: var(--text-light); margin-bottom: 24px; font-size: 1.05rem; }
-    .about-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 32px; }
-    .stat { text-align: center; padding: 24px; background: var(--light); border-radius: 12px; }
-    .stat h3 { font-size: 2.5rem; color: var(--accent); margin-bottom: 8px; }
-    .stat p { color: var(--text-light); font-size: 0.9rem; }
-    .about-image img { border-radius: 16px; box-shadow: var(--shadow); }
-    .testimonials { background: var(--primary); color: var(--white); }
-    .testimonials .section-title h2 { color: var(--white); }
-    .testimonials .section-title p { color: rgba(255,255,255,0.8); }
-    .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px; }
-    .testimonial-card { background: var(--white); color: var(--text-dark); border-radius: 16px; padding: 32px; position: relative; }
-    .testimonial-card::before { content: '"'; position: absolute; top: 20px; left: 24px; font-size: 4rem; color: var(--light); font-family: Georgia, serif; line-height: 1; }
-    .testimonial-text { font-style: italic; margin-bottom: 24px; position: relative; z-index: 1; }
-    .testimonial-author { display: flex; align-items: center; gap: 16px; }
-    .author-avatar { width: 50px; height: 50px; background: var(--light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--accent); }
-    .author-info h4 { color: var(--primary); margin-bottom: 4px; }
-    .author-info p { color: var(--text-light); font-size: 0.9rem; }
-    .stars { color: #FFD700; margin-bottom: 16px; }
-    .cta { background: linear-gradient(135deg, var(--accent) 0%, var(--secondary) 100%); padding: 80px 0; text-align: center; color: var(--white); }
-    .cta h2 { font-size: 2.5rem; margin-bottom: 16px; }
-    .cta p { font-size: 1.2rem; margin-bottom: 32px; opacity: 0.9; }
-    .cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
-    .contact { background: var(--white); }
-    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
-    .contact-info h3 { font-size: 1.8rem; color: var(--primary); margin-bottom: 24px; }
-    .contact-info p { color: var(--text-light); margin-bottom: 32px; }
-    .contact-item { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 24px; }
-    .contact-item i { font-size: 1.5rem; color: var(--accent); margin-top: 4px; }
-    .contact-item h4 { color: var(--primary); margin-bottom: 4px; }
-    .contact-item p { color: var(--text-light); margin: 0; }
-    .contact-form { background: var(--light); padding: 40px; border-radius: 16px; }
-    .form-group { margin-bottom: 24px; }
-    .form-group label { display: block; color: var(--primary); font-weight: 600; margin-bottom: 8px; }
-    .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 14px 18px; border: 2px solid transparent; border-radius: 8px; font-family: inherit; font-size: 1rem; background: var(--white); transition: border-color 0.3s; }
-    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--accent); }
-    .form-group textarea { resize: vertical; min-height: 120px; }
-    .form-submit { width: 100%; }
-    footer { background: var(--primary); color: var(--white); padding: 60px 0 30px; }
-    .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; margin-bottom: 40px; }
-    .footer-col h4 { font-size: 1.3rem; margin-bottom: 20px; color: var(--light); }
-    .footer-col p { color: rgba(255,255,255,0.8); margin-bottom: 16px; }
-    .footer-links { list-style: none; }
-    .footer-links li { margin-bottom: 12px; }
-    .footer-links a { color: rgba(255,255,255,0.8); transition: color 0.3s; }
-    .footer-links a:hover { color: var(--accent); }
-    .social-links { display: flex; gap: 16px; margin-top: 16px; }
-    .social-links a { width: 40px; height: 40px; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 1.2rem; transition: all 0.3s; }
-    .social-links a:hover { background: var(--accent); transform: translateY(-4px); }
-    .footer-bottom { text-align: center; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); color: rgba(255,255,255,0.6); }
-    .whatsapp-float { position: fixed; bottom: 30px; right: 30px; background: var(--success); color: var(--white); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4); z-index: 999; transition: all 0.3s; animation: pulse 2s infinite; }
-    .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6); }
-    @keyframes pulse { 0% { box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4); } 50% { box-shadow: 0 4px 30px rgba(37, 211, 102, 0.7); } 100% { box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4); } }
-    @media (max-width: 968px) { .hero-content { grid-template-columns: 1fr; text-align: center; } .hero-text h1 { font-size: 2.5rem; } .hero-buttons { justify-content: center; } .hero-image { order: -1; } .about-content { grid-template-columns: 1fr; } .contact-grid { grid-template-columns: 1fr; } .nav-links { display: none; } .mobile-menu-btn { display: block; } .model-card.featured { transform: scale(1); } .model-card.featured:hover { transform: translateY(-8px); } }
-    @media (max-width: 640px) { .hero { padding: 120px 0 60px; } .hero-text h1 { font-size: 2rem; } .section-title h2 { font-size: 2rem; } .btn { padding: 12px 24px; font-size: 0.95rem; } .hero-buttons { flex-direction: column; width: 100%; } .hero-buttons .btn { width: 100%; } }
+
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; font-size:16px; }
+    body { font-family:'Inter',sans-serif; background:var(--navy); color:var(--cream); overflow-x:hidden; line-height:1.6; }
+    h1,h2,h3,h4 { font-family:'Syne',sans-serif; line-height:1.15; }
+    a { text-decoration:none; color:inherit; }
+    img { max-width:100%; height:auto; display:block; }
+    .container { max-width:1200px; margin:0 auto; padding:0 24px; }
+
+    /* ── HEADER ──────────────────────────────────────── */
+    header {
+      position:fixed; top:0; width:100%; z-index:1000;
+      padding:20px 0; transition:all .4s ease;
+    }
+    header.scrolled {
+      background:rgba(5,13,26,.92); backdrop-filter:blur(20px);
+      padding:14px 0; border-bottom:1px solid var(--border);
+    }
+    nav { display:flex; justify-content:space-between; align-items:center; }
+    .logo { font-family:'Syne',sans-serif; font-size:1.6rem; font-weight:800; letter-spacing:-.02em; }
+    .logo span { color:var(--accent); }
+    .logo sub { font-size:.4rem; letter-spacing:.25em; color:var(--muted); display:block; text-transform:uppercase; font-family:'Inter',sans-serif; font-weight:400; }
+    .nav-links { display:flex; gap:36px; list-style:none; }
+    .nav-links a { font-size:.82rem; font-weight:500; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); transition:color .3s; }
+    .nav-links a:hover { color:var(--cream); }
+    .nav-cta {
+      padding:10px 24px; border:1px solid var(--accent);
+      color:var(--accent); font-size:.78rem; font-weight:600;
+      letter-spacing:.12em; text-transform:uppercase; transition:all .3s;
+    }
+    .nav-cta:hover { background:var(--accent); color:#fff; }
+    .mobile-btn { display:none; font-size:1.4rem; cursor:pointer; color:var(--cream); background:none; border:none; }
+
+    /* ── HERO ────────────────────────────────────────── */
+    .hero {
+      min-height:100vh; display:flex; align-items:center;
+      position:relative; overflow:hidden;
+      background:radial-gradient(ellipse at 30% 50%, rgba(46,134,222,.12) 0%, transparent 60%),
+                 radial-gradient(ellipse at 80% 20%, rgba(72,202,228,.07) 0%, transparent 50%),
+                 var(--navy);
+      padding:120px 0 80px;
+    }
+    .hero-grid { display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center; }
+    .hero-eyebrow {
+      display:inline-flex; align-items:center; gap:10px;
+      font-size:.72rem; font-weight:600; letter-spacing:.25em;
+      text-transform:uppercase; color:var(--accent); margin-bottom:20px;
+    }
+    .hero-eyebrow::before { content:''; width:30px; height:1px; background:var(--accent); }
+    .hero h1 { font-size:clamp(2.5rem,4.5vw,4rem); font-weight:800; margin-bottom:20px; }
+    .hero h1 em { font-style:normal; color:var(--accent); }
+    .hero-sub { font-size:1.05rem; color:var(--muted); font-weight:300; max-width:460px; margin-bottom:36px; line-height:1.8; }
+    .hero-btns { display:flex; gap:14px; flex-wrap:wrap; }
+    .btn {
+      display:inline-flex; align-items:center; gap:10px;
+      padding:14px 32px; font-family:'Inter',sans-serif;
+      font-size:.82rem; font-weight:600; letter-spacing:.1em;
+      text-transform:uppercase; cursor:pointer; transition:all .3s; border:none;
+    }
+    .btn-accent { background:var(--accent); color:#fff; }
+    .btn-accent:hover { background:#1a72cc; transform:translateY(-2px); box-shadow:0 10px 30px var(--glow); }
+    .btn-wa { background:var(--green); color:#fff; }
+    .btn-wa:hover { background:#1ebc57; transform:translateY(-2px); }
+    .btn-ghost { background:transparent; color:var(--cream); border:1px solid rgba(232,240,248,.25); }
+    .btn-ghost:hover { border-color:var(--cream); transform:translateY(-2px); }
+
+    /* Hero visual — switch illustration */
+    .hero-visual { position:relative; display:flex; justify-content:center; align-items:center; }
+    .switch-hero {
+      width:480px; max-width:100%;
+      filter:drop-shadow(0 40px 80px rgba(46,134,222,.3));
+      animation:float 6s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%,100% { transform:translateY(0); }
+      50% { transform:translateY(-16px); }
+    }
+    .hero-badge {
+      position:absolute; bottom:-10px; right:20px;
+      background:var(--deep); border:1px solid var(--border);
+      padding:12px 18px; display:flex; align-items:center; gap:10px;
+    }
+    .hero-badge i { color:var(--solar); font-size:1.1rem; }
+    .hero-badge span { font-size:.8rem; color:var(--muted); }
+    .hero-badge strong { display:block; font-size:.95rem; color:var(--cream); }
+
+    /* Stat row */
+    .hero-stats {
+      display:flex; gap:0; margin-top:48px;
+      border-top:1px solid var(--border); padding-top:32px;
+    }
+    .h-stat { flex:1; text-align:center; padding:0 20px; border-right:1px solid var(--border); }
+    .h-stat:last-child { border-right:none; }
+    .h-stat-num { font-family:'Syne',sans-serif; font-size:2rem; font-weight:800; color:var(--accent); display:block; }
+    .h-stat-label { font-size:.72rem; color:var(--muted); text-transform:uppercase; letter-spacing:.12em; }
+
+    /* ── SCROLL ANIMATION SECTION ────────────────────── */
+    #scroll-section { position:relative; height:600vh; }
+
+    #sticky-stage {
+      position:sticky; top:0; width:100%; height:100vh;
+      overflow:hidden; display:flex; align-items:center; justify-content:center;
+      background:var(--deep);
+    }
+
+    .scroll-bg {
+      position:absolute; inset:0;
+      background:radial-gradient(ellipse at 50% 50%, rgba(46,134,222,.08) 0%, transparent 70%);
+    }
+
+    /* Progress bar */
+    .scroll-progress {
+      position:absolute; top:0; left:0; height:2px;
+      background:linear-gradient(90deg, var(--accent), var(--cyan));
+      width:0%; transition:width .1s; z-index:10;
+    }
+
+    /* Stage label */
+    .stage-label {
+      position:absolute; top:32px; left:50%; transform:translateX(-50%);
+      font-size:.7rem; font-weight:600; letter-spacing:.3em; text-transform:uppercase;
+      color:var(--muted); z-index:10; white-space:nowrap;
+    }
+
+    /* Main 3D switch container */
+    .switch-scene {
+      position:relative; width:520px; height:340px;
+      perspective:1200px; z-index:5;
+    }
+
+    /* The switch body — base */
+    .sw-body {
+      position:absolute; inset:0;
+      transform-style:preserve-3d;
+      transform:rotateX(20deg) rotateY(-15deg);
+      transition:transform .8s cubic-bezier(.16,1,.3,1);
+    }
+
+    /* Base chassis */
+    .sw-chassis {
+      position:absolute; width:480px; height:80px;
+      left:20px; top:160px;
+      background:linear-gradient(180deg, #1a2a3e 0%, #0d1a2a 100%);
+      border:1px solid rgba(46,134,222,.3);
+      border-radius:6px;
+      box-shadow:0 20px 60px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.05);
+      transform-style:preserve-3d;
+    }
+
+    /* Ports strip on chassis */
+    .sw-ports {
+      position:absolute; bottom:10px; left:20px;
+      display:flex; gap:4px; align-items:center;
+    }
+    .sw-port {
+      width:22px; height:16px;
+      background:#0a1520; border:1px solid #1e3a5a;
+      border-radius:2px; position:relative;
+    }
+    .sw-port::after {
+      content:''; position:absolute; bottom:3px; left:3px; right:3px; height:2px;
+      background:rgba(46,134,222,.4); border-radius:1px;
+    }
+    .sw-port.active::after { background:var(--cyan); box-shadow:0 0 6px var(--cyan); }
+
+    /* LEDs */
+    .sw-leds {
+      position:absolute; top:12px; right:20px;
+      display:flex; gap:6px;
+    }
+    .sw-led {
+      width:8px; height:8px; border-radius:50%;
+      background:#0d2137;
+    }
+    .sw-led.green { background:#25d366; box-shadow:0 0 8px #25d366; animation:blink 1.5s infinite; }
+    .sw-led.blue  { background:var(--cyan); box-shadow:0 0 8px var(--cyan); animation:blink 2s .5s infinite; }
+    .sw-led.orange{ background:var(--solar); box-shadow:0 0 8px var(--solar); animation:blink 1.8s .3s infinite; }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:.3} }
+
+    /* The LID — this is what opens */
+    .sw-lid {
+      position:absolute; width:480px; height:80px;
+      left:20px; top:160px;
+      background:linear-gradient(180deg, #243548 0%, #1a2a3e 100%);
+      border:1px solid rgba(46,134,222,.4);
+      border-radius:6px 6px 0 0;
+      transform-origin:top center;
+      transform:rotateX(0deg);
+      transition:transform 1s cubic-bezier(.16,1,.3,1);
+      z-index:4;
+      box-shadow:0 -4px 20px rgba(0,0,0,.3), inset 0 1px 0 rgba(255,255,255,.08);
+    }
+    .sw-lid.open { transform:rotateX(-120deg); }
+
+    /* Lid label */
+    .sw-lid-label {
+      position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+      font-family:'Syne',sans-serif; font-size:.9rem; font-weight:700;
+      letter-spacing:.2em; color:rgba(232,240,248,.4); text-transform:uppercase;
+    }
+    .sw-lid-screws {
+      position:absolute; display:flex; gap:0;
+      width:100%; bottom:8px; padding:0 12px;
+      justify-content:space-between;
+    }
+    .sw-lid-screw {
+      width:10px; height:10px; border-radius:50%;
+      background:#0d1a2a; border:1px solid rgba(46,134,222,.2);
+    }
+
+    /* Internal components (revealed when lid opens) */
+    .sw-internals {
+      position:absolute; width:480px; height:74px;
+      left:20px; top:162px;
+      opacity:0; transition:opacity .6s .3s;
+      z-index:3;
+    }
+    .sw-internals.visible { opacity:1; }
+
+    /* PCB - green board */
+    .sw-pcb {
+      position:absolute; inset:4px;
+      background:linear-gradient(135deg, #0a2010 0%, #0d2a15 100%);
+      border:1px solid #1a4025; border-radius:3px;
+      overflow:hidden;
+    }
+    .sw-pcb::before {
+      content:''; position:absolute; inset:0;
+      background-image:
+        linear-gradient(rgba(26,100,40,.3) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(26,100,40,.3) 1px, transparent 1px);
+      background-size:8px 8px;
+    }
+
+    /* Chips on PCB */
+    .sw-chip {
+      position:absolute; border-radius:2px;
+      border:1px solid rgba(72,202,228,.3);
+      background:#0d1f10;
+      opacity:0; transition:all .5s;
+    }
+    .sw-chip.visible { opacity:1; }
+    .sw-chip::after {
+      content:attr(data-label);
+      position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+      font-size:.45rem; color:var(--cyan); font-weight:600; letter-spacing:.05em;
+      white-space:nowrap;
+    }
+
+    /* Chip positions */
+    .chip-cpu  { width:50px; height:40px; top:12px; left:30px; }
+    .chip-ram  { width:80px; height:16px; top:10px; left:100px; }
+    .chip-flash{ width:30px; height:24px; top:16px; left:200px; }
+    .chip-pwr  { width:40px; height:50px; top:8px; right:30px; background:#1a1010 !important; border-color:rgba(244,162,97,.3) !important; }
+    .chip-pwr::after { color:var(--solar) !important; }
+
+    /* Capacitors */
+    .sw-cap {
+      position:absolute; width:6px; height:10px; border-radius:1px;
+      background:#1a3020; border:1px solid rgba(72,202,228,.2);
+      opacity:0; transition:opacity .5s;
+    }
+    .sw-cap.visible { opacity:1; }
+
+    /* Narrative panel */
+    .scroll-narrative {
+      position:absolute; right:40px; top:50%; transform:translateY(-50%);
+      width:280px; z-index:10;
+    }
+    .narrative-stage {
+      opacity:0; transform:translateX(20px);
+      transition:all .6s cubic-bezier(.16,1,.3,1);
+      position:absolute; top:0; right:0; width:100%;
+    }
+    .narrative-stage.active { opacity:1; transform:translateX(0); position:relative; }
+    .narrative-num {
+      font-family:'Syne',sans-serif; font-size:4rem; font-weight:800;
+      color:rgba(46,134,222,.12); line-height:1; margin-bottom:8px;
+    }
+    .narrative-title {
+      font-family:'Syne',sans-serif; font-size:1.4rem; font-weight:700;
+      color:var(--cream); margin-bottom:10px;
+    }
+    .narrative-body { font-size:.85rem; color:var(--muted); line-height:1.75; }
+    .narrative-tag {
+      display:inline-block; margin-top:14px; padding:5px 12px;
+      border:1px solid var(--border); font-size:.68rem;
+      letter-spacing:.1em; text-transform:uppercase; color:var(--accent);
+    }
+
+    /* Scroll hint */
+    .scroll-hint {
+      position:absolute; bottom:32px; left:50%; transform:translateX(-50%);
+      display:flex; flex-direction:column; align-items:center; gap:10px;
+      color:var(--muted); font-size:.72rem; letter-spacing:.15em;
+      text-transform:uppercase; z-index:10;
+      transition:opacity .5s;
+    }
+    .scroll-hint.gone { opacity:0; pointer-events:none; }
+    .scroll-hint-line {
+      width:1px; height:50px;
+      background:linear-gradient(to bottom, var(--accent), transparent);
+      animation:drop 2s ease-in-out infinite;
+    }
+    @keyframes drop { 0%,100%{transform:scaleY(1)} 50%{transform:scaleY(1.2)} }
+
+    /* Stage dots */
+    .stage-dots {
+      position:absolute; left:40px; top:50%; transform:translateY(-50%);
+      display:flex; flex-direction:column; gap:12px; z-index:10;
+    }
+    .stage-dot {
+      width:8px; height:8px; border-radius:50%;
+      border:1px solid var(--muted); background:transparent;
+      transition:all .3s; cursor:default;
+    }
+    .stage-dot.active { background:var(--accent); border-color:var(--accent); box-shadow:0 0 10px var(--glow); }
+
+    /* Label arrows */
+    .comp-label {
+      position:absolute; display:flex; align-items:center; gap:8px;
+      opacity:0; transition:all .5s; pointer-events:none; z-index:8;
+    }
+    .comp-label.visible { opacity:1; }
+    .comp-label-line { height:1px; background:var(--accent); transition:width .5s; }
+    .comp-label-text { font-size:.65rem; font-weight:600; letter-spacing:.1em;
+      text-transform:uppercase; color:var(--cyan); white-space:nowrap; }
+    .comp-label-dot { width:6px; height:6px; border-radius:50%; background:var(--cyan); flex-shrink:0; }
+
+    /* ── SERVICES ─────────────────────────────────────── */
+    .services-section { padding:120px 0; background:var(--navy); }
+    .section-eyebrow {
+      display:flex; align-items:center; gap:12px;
+      font-size:.7rem; font-weight:600; letter-spacing:.25em;
+      text-transform:uppercase; color:var(--accent); margin-bottom:16px;
+    }
+    .section-eyebrow::before { content:''; width:30px; height:1px; background:var(--accent); }
+    .section-title-lg {
+      font-size:clamp(2rem,3.5vw,3rem); font-weight:800;
+      color:var(--cream); margin-bottom:60px;
+    }
+    .section-title-lg em { font-style:normal; color:var(--accent); }
+
+    .services-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border); border:1px solid var(--border); }
+    .svc-card {
+      background:var(--deep); padding:44px 36px;
+      transition:background .3s; position:relative; overflow:hidden;
+    }
+    .svc-card:hover { background:var(--blue); }
+    .svc-card::before {
+      content:''; position:absolute; top:0; left:0; right:0; height:2px;
+      background:linear-gradient(90deg, var(--accent), var(--cyan));
+      transform:scaleX(0); transform-origin:left; transition:transform .4s;
+    }
+    .svc-card:hover::before { transform:scaleX(1); }
+    .svc-icon {
+      width:54px; height:54px; border:1px solid var(--border);
+      display:flex; align-items:center; justify-content:center;
+      margin-bottom:28px; transition:all .3s;
+    }
+    .svc-card:hover .svc-icon { border-color:var(--accent); background:rgba(46,134,222,.08); }
+    .svc-icon i { font-size:1.3rem; color:var(--accent); }
+    .svc-card h3 { font-size:1.2rem; color:var(--cream); margin-bottom:12px; }
+    .svc-card p { font-size:.88rem; color:var(--muted); line-height:1.75; margin-bottom:20px; }
+    .svc-features { list-style:none; display:flex; flex-direction:column; gap:8px; }
+    .svc-features li { font-size:.8rem; color:var(--muted); display:flex; align-items:center; gap:8px; }
+    .svc-features li::before { content:''; width:4px; height:4px; border-radius:50%; background:var(--accent); flex-shrink:0; }
+
+    /* Solar service special highlight */
+    .svc-card.featured-svc { background:linear-gradient(135deg, rgba(244,162,97,.06) 0%, var(--deep) 100%); }
+    .svc-card.featured-svc .svc-icon { border-color:rgba(244,162,97,.4); }
+    .svc-card.featured-svc .svc-icon i { color:var(--solar); }
+    .svc-card.featured-svc::before { background:linear-gradient(90deg, var(--solar), #e07b3a); }
+    .svc-card.featured-svc:hover { background:linear-gradient(135deg, rgba(244,162,97,.1) 0%, var(--blue) 100%); }
+    .roi-pill {
+      display:inline-flex; align-items:center; gap:6px;
+      padding:5px 12px; background:rgba(244,162,97,.12);
+      border:1px solid rgba(244,162,97,.3);
+      font-size:.68rem; font-weight:600; letter-spacing:.08em;
+      text-transform:uppercase; color:var(--solar); margin-top:10px;
+    }
+
+    /* ── CLIENTS STRIP ───────────────────────────────── */
+    .clients-strip {
+      padding:60px 0; border-top:1px solid var(--border);
+      border-bottom:1px solid var(--border); background:var(--deep);
+    }
+    .clients-label {
+      font-size:.68rem; font-weight:600; letter-spacing:.25em;
+      text-transform:uppercase; color:var(--muted); text-align:center; margin-bottom:32px;
+    }
+    .clients-logos {
+      display:flex; justify-content:center; align-items:center;
+      gap:60px; flex-wrap:wrap;
+    }
+    .client-logo {
+      font-family:'Syne',sans-serif; font-size:1rem; font-weight:700;
+      color:rgba(232,240,248,.3); letter-spacing:.05em;
+      transition:color .3s;
+    }
+    .client-logo:hover { color:var(--cream); }
+
+    /* ── SOLAR ROI SECTION ──────────────────────────── */
+    .solar-section {
+      padding:120px 0;
+      background:radial-gradient(ellipse at 70% 50%, rgba(244,162,97,.08) 0%, transparent 60%), var(--navy);
+    }
+    .solar-grid { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; }
+    .solar-text h2 { font-size:clamp(1.8rem,3vw,2.8rem); color:var(--cream); margin-bottom:16px; }
+    .solar-text h2 em { font-style:normal; color:var(--solar); }
+    .solar-text p { font-size:.95rem; color:var(--muted); line-height:1.8; margin-bottom:32px; }
+
+    .roi-cards { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+    .roi-card {
+      padding:24px; border:1px solid var(--border); background:var(--deep);
+      text-align:center; transition:all .3s;
+    }
+    .roi-card:hover { border-color:rgba(244,162,97,.4); }
+    .roi-card .num {
+      font-family:'Syne',sans-serif; font-size:2.2rem; font-weight:800;
+      color:var(--solar); display:block; margin-bottom:6px;
+    }
+    .roi-card .lbl { font-size:.72rem; color:var(--muted); letter-spacing:.08em; text-transform:uppercase; }
+
+    .solar-visual { position:relative; }
+    .solar-panel-illustration {
+      background:var(--deep); border:1px solid var(--border); padding:32px;
+    }
+    .panel-grid {
+      display:grid; grid-template-columns:repeat(4,1fr); gap:6px; margin-bottom:20px;
+    }
+    .panel-cell {
+      aspect-ratio:1; background:linear-gradient(135deg, #0a1f35 0%, #0d2a4a 100%);
+      border:1px solid rgba(46,134,222,.2); position:relative; overflow:hidden;
+    }
+    .panel-cell::before {
+      content:''; position:absolute; inset:0;
+      background:linear-gradient(135deg, transparent 40%, rgba(72,202,228,.06) 100%);
+    }
+    .panel-cell.lit { border-color:rgba(244,162,97,.4); }
+    .panel-cell.lit::before { background:linear-gradient(135deg, transparent 40%, rgba(244,162,97,.1) 100%); }
+    .solar-savings {
+      display:flex; justify-content:space-between; align-items:center;
+      padding-top:16px; border-top:1px solid var(--border);
+    }
+    .solar-savings span { font-size:.75rem; color:var(--muted); }
+    .solar-savings strong { font-family:'Syne',sans-serif; font-size:1.1rem; color:var(--solar); }
+
+    /* Incentive list */
+    .incentive-list { list-style:none; display:flex; flex-direction:column; gap:12px; margin-top:28px; }
+    .incentive-list li {
+      display:flex; align-items:flex-start; gap:12px;
+      font-size:.88rem; color:var(--muted); line-height:1.6;
+    }
+    .incentive-list li i { color:var(--solar); font-size:.85rem; margin-top:3px; flex-shrink:0; }
+
+    /* ── PROCESS ─────────────────────────────────────── */
+    .process-section { padding:100px 0; background:var(--deep); }
+    .process-steps {
+      display:grid; grid-template-columns:repeat(4,1fr); gap:0;
+      margin-top:60px; position:relative;
+    }
+    .process-steps::after {
+      content:''; position:absolute; top:28px; left:10%; right:10%;
+      height:1px; background:var(--border);
+    }
+    .process-step { text-align:center; padding:0 20px; position:relative; z-index:1; }
+    .step-num {
+      width:56px; height:56px; border-radius:50%;
+      border:1px solid var(--border); background:var(--deep);
+      display:flex; align-items:center; justify-content:center;
+      margin:0 auto 24px;
+      font-family:'Syne',sans-serif; font-size:1.3rem; font-weight:800;
+      color:var(--accent); transition:all .3s;
+    }
+    .process-step:hover .step-num { border-color:var(--accent); background:rgba(46,134,222,.08); box-shadow:0 0 20px var(--glow); }
+    .process-step h4 { font-size:1rem; color:var(--cream); margin-bottom:10px; }
+    .process-step p { font-size:.82rem; color:var(--muted); line-height:1.7; }
+
+    /* ── TESTIMONIALS ────────────────────────────────── */
+    .testimonials-section { padding:100px 0; background:var(--navy); }
+    .testi-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:60px; }
+    .testi-card {
+      background:var(--deep); border:1px solid var(--border); padding:36px;
+      transition:all .3s;
+    }
+    .testi-card:hover { border-color:rgba(46,134,222,.4); transform:translateY(-6px); }
+    .testi-stars { color:#ffd700; font-size:.8rem; letter-spacing:3px; margin-bottom:18px; }
+    .testi-text { font-size:.92rem; color:var(--muted); line-height:1.8; margin-bottom:24px; font-style:italic; }
+    .testi-author { display:flex; align-items:center; gap:12px; }
+    .testi-avatar {
+      width:40px; height:40px; border-radius:50%;
+      background:var(--blue); border:1px solid var(--border);
+      display:flex; align-items:center; justify-content:center;
+      font-family:'Syne',sans-serif; font-weight:800; font-size:.85rem; color:var(--accent);
+    }
+    .testi-name { font-size:.88rem; font-weight:600; color:var(--cream); }
+    .testi-biz { font-size:.75rem; color:var(--muted); }
+
+    /* ── CTA ─────────────────────────────────────────── */
+    .cta-section {
+      padding:120px 0; text-align:center;
+      background:radial-gradient(ellipse at 50% 50%, rgba(46,134,222,.15) 0%, transparent 70%),
+                 var(--deep);
+      border-top:1px solid var(--border);
+    }
+    .cta-section h2 { font-size:clamp(2rem,4vw,3.5rem); color:var(--cream); margin-bottom:16px; }
+    .cta-section h2 em { font-style:normal; color:var(--accent); }
+    .cta-section p { font-size:1rem; color:var(--muted); margin-bottom:40px; max-width:520px; margin-left:auto; margin-right:auto; }
+    .cta-btns { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+
+    /* ── CONTACT ─────────────────────────────────────── */
+    .contact-section { padding:100px 0; background:var(--navy); }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:60px; }
+    .contact-info h3 { font-size:1.8rem; color:var(--cream); margin-bottom:12px; }
+    .contact-info p { color:var(--muted); margin-bottom:32px; font-size:.95rem; }
+    .contact-item { display:flex; align-items:flex-start; gap:16px; margin-bottom:20px; }
+    .contact-item i { color:var(--accent); font-size:1.1rem; margin-top:3px; }
+    .contact-item h4 { font-size:.88rem; font-weight:600; color:var(--cream); margin-bottom:2px; }
+    .contact-item p { color:var(--muted); font-size:.85rem; margin:0; }
+    .contact-form {
+      background:var(--deep); border:1px solid var(--border); padding:40px;
+    }
+    .form-group { margin-bottom:20px; }
+    .form-group label { display:block; color:var(--muted); font-size:.78rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase; margin-bottom:8px; }
+    .form-group input, .form-group select, .form-group textarea {
+      width:100%; padding:13px 16px;
+      background:var(--navy); border:1px solid var(--border);
+      color:var(--cream); font-family:'Inter',sans-serif; font-size:.9rem;
+      outline:none; transition:border-color .3s;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color:var(--accent); }
+    .form-group select option { background:var(--navy); }
+    .form-group textarea { resize:vertical; min-height:110px; }
+
+    /* ── FOOTER ──────────────────────────────────────── */
+    footer { background:var(--deep); border-top:1px solid var(--border); padding:60px 0 28px; }
+    .footer-grid { display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:48px; margin-bottom:48px; }
+    .footer-brand .logo { margin-bottom:16px; display:inline-block; }
+    .footer-brand p { font-size:.85rem; color:var(--muted); line-height:1.8; max-width:280px; }
+    .footer-social { display:flex; gap:10px; margin-top:20px; }
+    .social-btn {
+      width:36px; height:36px; border:1px solid var(--border);
+      display:flex; align-items:center; justify-content:center;
+      color:var(--muted); font-size:.85rem; transition:all .3s;
+    }
+    .social-btn:hover { border-color:var(--accent); color:var(--accent); }
+    .footer-col h4 { font-size:.72rem; font-weight:600; letter-spacing:.2em; text-transform:uppercase; color:var(--cream); margin-bottom:20px; }
+    .footer-links { list-style:none; display:flex; flex-direction:column; gap:10px; }
+    .footer-links a { font-size:.85rem; color:var(--muted); transition:color .3s; display:flex; align-items:center; gap:6px; }
+    .footer-links a:hover { color:var(--accent); }
+    .footer-links a::before { content:'—'; opacity:.3; font-size:.7rem; }
+    .footer-bottom {
+      display:flex; align-items:center; justify-content:space-between;
+      padding-top:24px; border-top:1px solid var(--border);
+      font-size:.75rem; color:rgba(122,143,168,.4);
+    }
+
+    /* WhatsApp float */
+    .wa-float {
+      position:fixed; bottom:28px; right:28px;
+      width:58px; height:58px; background:var(--green);
+      border-radius:50%; display:flex; align-items:center; justify-content:center;
+      font-size:1.8rem; color:#fff; z-index:999;
+      box-shadow:0 4px 20px rgba(37,211,102,.4);
+      animation:pulse-wa 2.5s infinite;
+      transition:transform .3s;
+    }
+    .wa-float:hover { transform:scale(1.1); }
+    @keyframes pulse-wa {
+      0%,100% { box-shadow:0 4px 20px rgba(37,211,102,.4); }
+      50% { box-shadow:0 4px 35px rgba(37,211,102,.65); }
+    }
+
+    /* Reveal animations */
+    .reveal { opacity:0; transform:translateY(32px); transition:opacity .9s cubic-bezier(.16,1,.3,1), transform .9s cubic-bezier(.16,1,.3,1); }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+    .reveal-d1 { transition-delay:.1s; }
+    .reveal-d2 { transition-delay:.2s; }
+    .reveal-d3 { transition-delay:.3s; }
+
+    /* ── RESPONSIVE ──────────────────────────────────── */
+    @media(max-width:1024px) {
+      .hero-grid { grid-template-columns:1fr; text-align:center; }
+      .hero-sub { margin:0 auto 36px; }
+      .hero-btns { justify-content:center; }
+      .hero-stats { justify-content:center; }
+      .switch-hero { width:340px; }
+      .services-grid { grid-template-columns:repeat(2,1fr); }
+      .solar-grid { grid-template-columns:1fr; }
+      .contact-grid { grid-template-columns:1fr; }
+      .footer-grid { grid-template-columns:1fr 1fr; }
+      .scroll-narrative { right:20px; width:220px; }
+    }
+    @media(max-width:768px) {
+      .nav-links { display:none; }
+      .mobile-btn { display:block; }
+      .services-grid { grid-template-columns:1fr; }
+      .testi-grid { grid-template-columns:1fr; }
+      .process-steps { grid-template-columns:repeat(2,1fr); gap:32px; }
+      .process-steps::after { display:none; }
+      .footer-grid { grid-template-columns:1fr; }
+      .scroll-narrative { display:none; }
+      .stage-dots { display:none; }
+    }
   </style>
 </head>
 <body>
-  <!-- Header -->
-  <header>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="container">
     <nav>
-      <div class="logo">Playa<span>Byte</span></div>
+      <div class="logo">Playa<span>Byte</span><sub>Riviera Maya · Tecnología</sub></div>
       <ul class="nav-links">
-        <li><a href="#inicio">Inicio</a></li>
         <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#planes">Planes</a></li>
+        <li><a href="#solar">Solar</a></li>
         <li><a href="#nosotros">Nosotros</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
-      <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+      <a href="https://wa.me/529841259968?text=Hola%20PlayaByte,%20me%20interesa%20una%20cotización" class="nav-cta" target="_blank">Cotizar</a>
+      <button class="mobile-btn"><i class="fas fa-bars"></i></button>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <!-- Hero Section -->
-  <section class="hero" id="inicio">
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-text">
-          <h1>Soporte Tecnológico para Tu Negocio</h1>
-          <p class="tagline">Tecnología segura, futuro garantizado</p>
-          <div class="hero-buttons">
-            <a href="https://wa.me/529841259968?text=Hola%20PlayaByte,%20me%20interesa%20una%20cotización" class="btn btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> Cotizar por WhatsApp</a>
-            <a href="#servicios" class="btn btn-primary">Ver Servicios</a>
-          </div>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <div class="hero-eyebrow">Playa del Carmen · Riviera Maya</div>
+        <h1>Tu infraestructura<br>tecnológica,<br><em>completa.</em></h1>
+        <p class="hero-sub">Cámaras de seguridad, instalación eléctrica y paneles solares para negocios de la Riviera Maya. Un solo equipo, tres soluciones.</p>
+        <div class="hero-btns">
+          <a href="https://wa.me/529841259968?text=Hola%20PlayaByte,%20me%20interesa%20una%20cotización" class="btn btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> Cotizar gratis</a>
+          <a href="#scroll-section" class="btn btn-ghost"><i class="fas fa-play"></i> Ver cómo funciona</a>
         </div>
-        <div class="hero-image">
-          <img src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?w=600&h=400&fit=crop" alt="Soporte tecnológico Playa del Carmen">
+        <div class="hero-stats">
+          <div class="h-stat"><span class="h-stat-num">+100</span><span class="h-stat-label">Clientes</span></div>
+          <div class="h-stat"><span class="h-stat-num">24h</span><span class="h-stat-label">Respuesta</span></div>
+          <div class="h-stat"><span class="h-stat-num">3–5</span><span class="h-stat-label">Años ROI Solar</span></div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Trust Badges -->
-  <section class="trust-badges">
-    <div class="container">
-      <div class="badges-grid">
-        <div class="badge"><i class="fas fa-clock"></i><h3>Respuesta Rápida</h3><p>Atención en menos de 24hrs</p></div>
-        <div class="badge"><i class="fas fa-certificate"></i><h3>Técnicos Certificados</h3><p>Personal calificado</p></div>
-        <div class="badge"><i class="fas fa-shield-alt"></i><h3>Garantía</h3><p>Trabajos garantizados</p></div>
-        <div class="badge"><i class="fas fa-handshake"></i><h3>Confianza</h3><p>+100 clientes satisfechos</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Services Section -->
-  <section class="services section" id="servicios">
-    <div class="container">
-      <div class="section-title"><h2>Nuestros Servicios</h2><p>Soluciones tecnológicas completas para negocios y hogares en Playa del Carmen</p></div>
-      <div class="services-grid">
-        <div class="service-card">
-          <div class="service-icon"><i class="fas fa-laptop-medical"></i></div>
-          <h3>💻 Soporte Técnico</h3>
-          <p>Mantenimiento preventivo y correctivo para que tu equipo siempre funcione</p>
-          <ul class="service-features"><li>Diagnóstico de equipos</li><li>Reparación de computadoras</li><li>Reparación de impresoras</li><li>Asistencia remota</li><li>Mantenimiento preventivo</li></ul>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fas fa-wifi"></i></div>
-          <h3>🌐 Redes e Internet</h3>
-          <p>Conexión estable y rápida para tu negocio o hogar</p>
-          <ul class="service-features"><li>Instalación de redes</li><li>Solución de fallas</li><li>Optimización de WiFi</li><li>Cableado estructurado</li><li>Configuración de routers</li></ul>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fas fa-video"></i></div>
-          <h3>📹 Cámaras de Seguridad</h3>
-          <p>Vigilancia 24/7 para proteger lo que más importa</p>
-          <ul class="service-features"><li>Instalación de cámaras</li><li>Mantenimiento de CCTV</li><li>Cableado y conexiones</li><li>Configuración remota</li><li>Monitoreo desde celular</li></ul>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fas fa-bell"></i></div>
-          <h3>🔔 Alarmas</h3>
-          <p>Seguridad inteligente para casas y comercios</p>
-          <ul class="service-features"><li>Instalación de alarmas</li><li>Sensores de movimiento</li><li>Alertas al celular</li><li>Integración con cámaras</li><li>Mantenimiento</li></ul>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fas fa-file-invoice"></i></div>
-          <h3>🧾 Software CONTPAQi</h3>
-          <p>Soporte especializado para tu sistema contable</p>
-          <ul class="service-features"><li>Instalación CONTPAQi</li><li>Configuración general</li><li>Actualizaciones</li><li>Respaldo de información</li><li>Capacitación básica</li></ul>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fas fa-shopping-cart"></i></div>
-          <h3>🛒 Venta de Equipos</h3>
-          <p>Todo lo que necesitas en un solo lugar</p>
-          <ul class="service-features"><li>Equipos de cómputo</li><li>Accesorios</li><li>Consumibles</li><li>Asesoría de compra</li><li>Garantía incluida</li></ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Business Model Section -->
-  <section class="business-model section" id="planes">
-    <div class="container">
-      <div class="section-title"><h2>Pólizas de Servicio</h2><p>Elige el plan que mejor se adapte a las necesidades de tu negocio</p></div>
-      <div class="model-grid">
-        <div class="model-card">
-          <div class="model-icon"><i class="fas fa-shield-alt"></i></div>
-          <h3>Póliza Básica</h3>
-          <p>Ideal para pequeños negocios y hogares</p>
-          <ul class="model-features"><li>Mantenimiento preventivo mensual</li><li>Hasta 5 equipos de cómputo</li><li>1 impresora incluida</li><li>Soporte remoto ilimitado</li><li>2 visitas mensuales al mes</li><li>Diagnóstico de hardware</li><li>Revisión de software instalado</li><li>10% descuento en refacciones</li><li>10% descuento en accesorios</li></ul>
-          <div style="text-align: center; margin: 24px 0;"><span style="font-size: 2rem; font-weight: 700; color: var(--primary);">$4,500</span><span style="color: var(--text-light);">/mes + IVA</span></div>
-          <a href="https://wa.me/529841259968?text=Me%20interesa%20la%20Póliza%20Básica%20de%20$4,500" class="btn btn-primary" target="_blank">Contratar Básica</a>
-        </div>
-        <div class="model-card featured">
-          <div class="model-icon"><i class="fas fa-crown"></i></div>
-          <h3>Póliza Premium</h3>
-          <p>Soporte completo para empresas en crecimiento</p>
-          <ul class="model-features"><li>Mantenimiento preventivo mensual</li><li>Equipos de cómputo ILIMITADOS</li><li>Impresoras ILIMITADAS</li><li>Soporte remoto 24/7</li><li>Visitas ILIMITADAS al mes</li><li>Atención PRIORITARIA</li><li>Mantenimiento cámaras de seguridad</li><li>Soporte de red interna</li><li>Instalación CONTPAQi incluida</li><li>Asistencia en sitio sin costo</li><li>20% descuento en refacciones</li><li>20% descuento en accesorios</li><li>Reporte mensual de servicios</li></ul>
-          <div style="text-align: center; margin: 24px 0;"><span style="font-size: 2rem; font-weight: 700; color: var(--primary);">$8,300</span><span style="color: var(--text-light);">/mes + IVA</span></div>
-          <a href="https://wa.me/529841259968?text=Me%20interesa%20la%20Póliza%20Premium%20de%20$8,300" class="btn btn-whatsapp" target="_blank">Contratar Premium</a>
-        </div>
-      </div>
-      <div style="text-align: center; margin-top: 48px; padding: 32px; background: var(--light); border-radius: 16px;">
-        <h3 style="color: var(--primary); margin-bottom: 16px;">¿No necesitas una póliza mensual?</h3>
-        <p style="color: var(--text-light); margin-bottom: 24px; max-width: 600px; margin-left: auto; margin-right: auto;">También ofrecemos servicios por evento para instalaciones, reparaciones y configuraciones puntuales. Sin compromiso mensual, sin sorpresas.</p>
-        <a href="https://wa.me/529841259968?text=Me%20interesa%20un%20servicio%20por%20evento" class="btn btn-primary" target="_blank">Cotizar Servicio Puntual</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section class="about section" id="nosotros">
-    <div class="container">
-      <div class="about-content">
-        <div class="about-text">
-          <h2>Tu Socio Tecnológico en Playa del Carmen</h2>
-          <p>PlayaByte es una empresa de soporte tecnológico ubicada en Playa del Carmen que ayuda a negocios y hogares a mantener su infraestructura tecnológica funcionando correctamente.</p>
-          <p>Nuestro compromiso es brindarte soluciones integrales en redes, equipos, seguridad y software, con la confianza de un equipo certificado y la rapidez que tu negocio necesita.</p>
-          <div class="about-stats">
-            <div class="stat"><h3>+100</h3><p>Clientes Satisfechos</p></div>
-            <div class="stat"><h3>24hrs</h3><p>Tiempo de Respuesta</p></div>
-            <div class="stat"><h3>+500</h3><p>Servicios Realizados</p></div>
-            <div class="stat"><h3>100%</h3><p>Garantía</p></div>
-          </div>
-        </div>
-        <div class="about-image"><img src="https://images.unsplash.com/photo-1581092921461-eab62e97a783?w=600&h=500&fit=crop" alt="Técnico PlayaByte trabajando"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Testimonials Section -->
-  <section class="testimonials section">
-    <div class="container">
-      <div class="section-title"><h2>Confían en Nosotros</h2><p>Los beach clubs más icónicos de Playa del Carmen eligen PlayaByte</p></div>
-      <div class="testimonials-grid">
-        <div class="testimonial-card">
-          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-          <p class="testimonial-text">"Excelente servicio y atención. Resolvieron nuestro problema de red de manera rápida y eficiente."</p>
-          <div class="testimonial-author">
-            <div class="author-avatar">M</div>
-            <div class="author-info">
-              <h4>Margarita's Beach Club</h4>
-              <p>Cliente Satisfecho</p>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-          <p class="testimonial-text">"La mejora en nuestra conectividad fue inmediata tras su intervención. Totalmente recomendados."</p>
-          <div class="testimonial-author">
-            <div class="author-avatar">C</div>
-            <div class="author-info">
-              <h4>Club de Playa del Sol</h4>
-              <p>Cliente Premium</p>
-            </div>
+      <div class="hero-visual">
+        <!-- SVG Switch Illustration -->
+        <svg class="switch-hero" viewBox="0 0 480 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Chassis body -->
+          <rect x="20" y="100" width="440" height="90" rx="6" fill="url(#chassisGrad)" stroke="rgba(46,134,222,0.4)" stroke-width="1"/>
+          <!-- Top surface -->
+          <rect x="20" y="100" width="440" height="16" rx="6" fill="url(#topGrad)"/>
+          <!-- Grid lines on top -->
+          <line x1="60" y1="100" x2="60" y2="116" stroke="rgba(46,134,222,0.2)" stroke-width="1"/>
+          <line x1="100" y1="100" x2="100" y2="116" stroke="rgba(46,134,222,0.2)" stroke-width="1"/>
+          <line x1="140" y1="100" x2="140" y2="116" stroke="rgba(46,134,222,0.2)" stroke-width="1"/>
+          <!-- Ports -->
+          <rect x="36" y="156" width="24" height="18" rx="2" fill="#0a1520" stroke="rgba(46,134,222,0.4)" stroke-width="1"/>
+          <rect x="66" y="156" width="24" height="18" rx="2" fill="#0a1520" stroke="rgba(72,202,228,0.6)" stroke-width="1"/>
+          <rect x="96" y="156" width="24" height="18" rx="2" fill="#0a1520" stroke="rgba(46,134,222,0.4)" stroke-width="1"/>
+          <rect x="126" y="156" width="24" height="18" rx="2" fill="#0a1520" stroke="rgba(46,134,222,0.4)" stroke-width="1"/>
+          <rect x="156" y="156" width="24" height="18" rx="2" fill="#0a1520" stroke="rgba(72,202,228,0.6)" stroke-width="1"/>
+          <rect x="186" y="156" width="24" height="18" rx="2" fill="#0a1520" stroke="rgba(46,134,222,0.4)" stroke-width="1"/>
+          <rect x="216" y="156" width="24" height="18" rx="2" fill="#0a1520" stroke="rgba(46,134,222,0.4)" stroke-width="1"/>
+          <rect x="246" y="156" width="24" height="18" rx="2" fill="#0a1520" stroke="rgba(72,202,228,0.6)" stroke-width="1"/>
+          <!-- LEDs -->
+          <circle cx="340" cy="120" r="4" fill="#25d366" opacity="0.9"/>
+          <circle cx="354" cy="120" r="4" fill="#48CAE4" opacity="0.9"/>
+          <circle cx="368" cy="120" r="4" fill="#F4A261" opacity="0.9"/>
+          <circle cx="382" cy="120" r="4" fill="#25d366" opacity="0.6"/>
+          <!-- Label -->
+          <text x="240" y="137" text-anchor="middle" font-family="Syne,sans-serif" font-size="10" font-weight="700" fill="rgba(232,240,248,0.3)" letter-spacing="3">PLAYABYTE NETWORK</text>
+          <!-- Ventilation slots -->
+          <rect x="300" y="156" width="2" height="18" rx="1" fill="rgba(46,134,222,0.3)"/>
+          <rect x="308" y="156" width="2" height="18" rx="1" fill="rgba(46,134,222,0.3)"/>
+          <rect x="316" y="156" width="2" height="18" rx="1" fill="rgba(46,134,222,0.3)"/>
+          <rect x="324" y="156" width="2" height="18" rx="1" fill="rgba(46,134,222,0.3)"/>
+          <!-- Side depth -->
+          <rect x="460" y="106" width="8" height="78" rx="2" fill="#0d1a2a"/>
+          <!-- Glow effect -->
+          <ellipse cx="240" cy="220" rx="180" ry="20" fill="rgba(46,134,222,0.15)"/>
+          <defs>
+            <linearGradient id="chassisGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1a2a3e"/>
+              <stop offset="100%" stop-color="#0d1a2a"/>
+            </linearGradient>
+            <linearGradient id="topGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#243548"/>
+              <stop offset="100%" stop-color="#1a2a3e"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="hero-badge">
+          <i class="fas fa-solar-panel"></i>
+          <div>
+            <strong>Panel Solar</strong>
+            <span>ROI en 3–5 años · Q. Roo</span>
           </div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- CTA Section -->
-  <section class="cta">
-    <div class="container">
-      <h2>¿Listo para mejorar la tecnología de tu negocio?</h2>
-      <p>Contáctanos hoy mismo y descubre cómo podemos ayudarte a crecer de manera segura.</p>
-      <div class="cta-buttons">
-        <a href="#contacto" class="btn btn-primary">Contáctanos</a>
-        <a href="https://wa.me/529841259968" class="btn btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> Hablar por WhatsApp</a>
+<!-- SCROLL ANIMATION — Switch Exploded View -->
+<div id="scroll-section">
+  <div id="sticky-stage">
+    <div class="scroll-bg"></div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <div class="stage-label" id="stageLabel">Infraestructura que protege tu negocio</div>
+
+    <!-- Stage dots -->
+    <div class="stage-dots">
+      <div class="stage-dot active" id="dot0"></div>
+      <div class="stage-dot" id="dot1"></div>
+      <div class="stage-dot" id="dot2"></div>
+      <div class="stage-dot" id="dot3"></div>
+      <div class="stage-dot" id="dot4"></div>
+    </div>
+
+    <!-- The 3D switch scene -->
+    <div class="switch-scene" id="switchScene">
+      <div class="sw-body" id="swBody">
+
+        <!-- Base chassis -->
+        <div class="sw-chassis">
+          <!-- Ports -->
+          <div class="sw-ports" id="swPorts">
+            <div class="sw-port active"></div>
+            <div class="sw-port active"></div>
+            <div class="sw-port"></div>
+            <div class="sw-port active"></div>
+            <div class="sw-port"></div>
+            <div class="sw-port active"></div>
+            <div class="sw-port"></div>
+            <div class="sw-port active"></div>
+            <div class="sw-port"></div>
+            <div class="sw-port active"></div>
+            <div class="sw-port"></div>
+            <div class="sw-port active"></div>
+            <div class="sw-port"></div>
+            <div class="sw-port active"></div>
+            <div class="sw-port"></div>
+          </div>
+          <!-- LEDs -->
+          <div class="sw-leds">
+            <div class="sw-led green"></div>
+            <div class="sw-led blue"></div>
+            <div class="sw-led orange"></div>
+            <div class="sw-led green"></div>
+          </div>
+        </div>
+
+        <!-- Internal components (revealed when lid opens) -->
+        <div class="sw-internals" id="swInternals">
+          <div class="sw-pcb">
+            <!-- Capacitors scattered on PCB -->
+            <div class="sw-cap" style="top:8px;left:180px"></div>
+            <div class="sw-cap" style="top:8px;left:190px"></div>
+            <div class="sw-cap" style="top:8px;left:200px"></div>
+            <div class="sw-cap" style="top:30px;left:260px"></div>
+            <div class="sw-cap" style="top:30px;left:272px"></div>
+
+            <!-- Main chips -->
+            <div class="sw-chip chip-cpu" data-label="CPU"></div>
+            <div class="sw-chip chip-ram" data-label="DDR4 RAM"></div>
+            <div class="sw-chip chip-flash" data-label="FLASH"></div>
+            <div class="sw-chip chip-pwr" data-label="PWR"></div>
+          </div>
+        </div>
+
+        <!-- The opening lid -->
+        <div class="sw-lid" id="swLid">
+          <span class="sw-lid-label">PlayaByte</span>
+          <div class="sw-lid-screws">
+            <div class="sw-lid-screw"></div>
+            <div class="sw-lid-screw"></div>
+            <div class="sw-lid-screw"></div>
+            <div class="sw-lid-screw"></div>
+          </div>
+        </div>
+
+      </div><!-- /sw-body -->
+
+      <!-- Component labels (appear at each stage) -->
+      <div class="comp-label" id="labelPcb" style="top:120px;left:-160px;">
+        <div class="comp-label-dot"></div>
+        <div class="comp-label-line" style="width:60px"></div>
+        <span class="comp-label-text">Placa principal</span>
+      </div>
+      <div class="comp-label" id="labelCpu" style="top:140px;left:-140px;">
+        <div class="comp-label-dot"></div>
+        <div class="comp-label-line" style="width:40px"></div>
+        <span class="comp-label-text">Procesador</span>
+      </div>
+      <div class="comp-label" id="labelPwr" style="top:130px;right:-160px; flex-direction:row-reverse;">
+        <div class="comp-label-dot"></div>
+        <div class="comp-label-line" style="width:50px"></div>
+        <span class="comp-label-text">Módulo de energía</span>
+      </div>
+      <div class="comp-label" id="labelPorts" style="top:220px;left:50%;transform:translateX(-50%);">
+        <div class="comp-label-dot"></div>
+        <div class="comp-label-line" style="width:30px"></div>
+        <span class="comp-label-text">24 puertos Gigabit</span>
+      </div>
+
+    </div><!-- /switch-scene -->
+
+    <!-- Narrative panel -->
+    <div class="scroll-narrative">
+
+      <div class="narrative-stage active" id="stage0">
+        <div class="narrative-num">00</div>
+        <div class="narrative-title">Red empresarial</div>
+        <p class="narrative-body">La infraestructura de red es el sistema nervioso de tu negocio. Sin ella, nada funciona.</p>
+        <span class="narrative-tag">Conectividad total</span>
+      </div>
+
+      <div class="narrative-stage" id="stage1">
+        <div class="narrative-num">01</div>
+        <div class="narrative-title">El corazón del sistema</div>
+        <p class="narrative-body">Abrimos el equipo. Aquí vive la inteligencia que distribuye señal a cada punto de tu negocio.</p>
+        <span class="narrative-tag">Instalación profesional</span>
+      </div>
+
+      <div class="narrative-stage" id="stage2">
+        <div class="narrative-num">02</div>
+        <div class="narrative-title">Procesador central</div>
+        <p class="narrative-body">Un CPU dedicado gestiona el tráfico de red en tiempo real, sin cuellos de botella ni caídas.</p>
+        <span class="narrative-tag">Cero interrupciones</span>
+      </div>
+
+      <div class="narrative-stage" id="stage3">
+        <div class="narrative-num">03</div>
+        <div class="narrative-title">Energía estabilizada</div>
+        <p class="narrative-body">El módulo de energía protege contra picos eléctricos. Tu equipo dura más, falla menos.</p>
+        <span class="narrative-tag">Instalación eléctrica</span>
+      </div>
+
+      <div class="narrative-stage" id="stage4">
+        <div class="narrative-num">04</div>
+        <div class="narrative-title">24 puertos activos</div>
+        <p class="narrative-body">Cámaras, computadoras, puntos de venta y teléfonos — todos conectados y monitoreados desde tu celular.</p>
+        <span class="narrative-tag">Monitoreo remoto</span>
+      </div>
+
+    </div><!-- /scroll-narrative -->
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint" id="scrollHint">
+      <div class="scroll-hint-line"></div>
+      <span>Scroll</span>
+    </div>
+
+  </div>
+</div>
+
+<!-- CLIENTS -->
+<div class="clients-strip">
+  <div class="container">
+    <p class="clients-label">Clientes que confían en PlayaByte</p>
+    <div class="clients-logos">
+      <span class="client-logo">Beach Club Único</span>
+      <span class="client-logo">Martina Beach</span>
+      <span class="client-logo">Xpu-Ha</span>
+      <span class="client-logo">Cenotes Riviera</span>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services-section" id="servicios">
+  <div class="container">
+    <div class="section-eyebrow reveal">Nuestros servicios</div>
+    <h2 class="section-title-lg reveal reveal-d1">Tres servicios.<br><em>Un solo equipo.</em></h2>
+
+    <div class="services-grid">
+
+      <div class="svc-card reveal">
+        <div class="svc-icon"><i class="fas fa-video"></i></div>
+        <h3>Cámaras de Seguridad</h3>
+        <p>Vigilancia 24/7 en HD para beach clubs, hoteles, cenotes y negocios. Monitoreo desde tu celular en cualquier parte del mundo.</p>
+        <ul class="svc-features">
+          <li>Instalación CCTV profesional</li>
+          <li>Cámaras HD / 4K interior y exterior</li>
+          <li>Acceso remoto desde celular</li>
+          <li>Grabación en nube o disco local</li>
+          <li>Mantenimiento y soporte</li>
+        </ul>
+      </div>
+
+      <div class="svc-card reveal reveal-d1">
+        <div class="svc-icon"><i class="fas fa-bolt"></i></div>
+        <h3>Instalación Eléctrica</h3>
+        <p>Instalación y mantenimiento de rejilla eléctrica para proyectos comerciales en Riviera Maya. Trabajo certificado con garantía.</p>
+        <ul class="svc-features">
+          <li>Instalación de tableros eléctricos</li>
+          <li>Cableado estructurado comercial</li>
+          <li>Protección contra sobretensiones</li>
+          <li>Certificación y normas NOM</li>
+          <li>Mantenimiento preventivo</li>
+        </ul>
+      </div>
+
+      <div class="svc-card featured-svc reveal reveal-d2">
+        <div class="svc-icon"><i class="fas fa-solar-panel"></i></div>
+        <h3>Paneles Solares</h3>
+        <p>Instala energía solar y recupera tu inversión en 3–5 años. Quintana Roo tiene el mejor potencial solar de México.</p>
+        <ul class="svc-features">
+          <li>Instalación y configuración</li>
+          <li>Sistemas on-grid y off-grid</li>
+          <li>Medición neta con CFE</li>
+          <li>Mantenimiento incluido</li>
+          <li>Asesoría de financiamiento</li>
+        </ul>
+        <div class="roi-pill"><i class="fas fa-chart-line"></i> ROI comprobado 3–5 años</div>
+      </div>
+
+      <div class="svc-card reveal">
+        <div class="svc-icon"><i class="fas fa-wifi"></i></div>
+        <h3>Redes e Internet</h3>
+        <p>Diseño e instalación de redes empresariales para negocios de alta demanda. WiFi corporativo, VPN y soporte remoto.</p>
+        <ul class="svc-features">
+          <li>Diseño de red empresarial</li>
+          <li>WiFi de alta densidad</li>
+          <li>Cableado Cat6 / Cat6A</li>
+          <li>Configuración de routers y switches</li>
+          <li>Soporte remoto y presencial</li>
+        </ul>
+      </div>
+
+      <div class="svc-card reveal reveal-d1">
+        <div class="svc-icon"><i class="fas fa-laptop-medical"></i></div>
+        <h3>Soporte Técnico IT</h3>
+        <p>Mantenimiento preventivo y correctivo para toda tu infraestructura tecnológica. Respuesta en menos de 24 horas.</p>
+        <ul class="svc-features">
+          <li>Diagnóstico y reparación</li>
+          <li>Mantenimiento preventivo</li>
+          <li>Asistencia remota</li>
+          <li>Soporte CONTPAQi</li>
+          <li>Respaldo de información</li>
+        </ul>
+      </div>
+
+      <div class="svc-card reveal reveal-d2">
+        <div class="svc-icon"><i class="fas fa-bell"></i></div>
+        <h3>Alarmas y Accesos</h3>
+        <p>Sistemas de alarma inteligente integrados con cámaras. Control de accesos para personal y visitantes.</p>
+        <ul class="svc-features">
+          <li>Alarmas con sensores de movimiento</li>
+          <li>Alertas en tiempo real al celular</li>
+          <li>Integración con CCTV</li>
+          <li>Control de acceso biométrico</li>
+          <li>Monitoreo 24/7</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SOLAR ROI -->
+<section class="solar-section" id="solar">
+  <div class="container">
+    <div class="solar-grid">
+      <div class="solar-text reveal">
+        <div class="section-eyebrow">Energía solar · Quintana Roo</div>
+        <h2>Deja de pagarle<br>a CFE. <em>Genera<br>tu propia energía.</em></h2>
+        <p>Quintana Roo recibe 4.7 kWh/m² al día — uno de los mejores índices de México. Con nuestros sistemas solares, tu negocio recupera la inversión en 3 a 5 años y genera electricidad gratis los siguientes 20.</p>
+
+        <ul class="incentive-list">
+          <li><i class="fas fa-check-circle"></i> 100% deducible de impuestos en el primer año fiscal</li>
+          <li><i class="fas fa-check-circle"></i> Medición neta: el excedente va a CFE y genera créditos</li>
+          <li><i class="fas fa-check-circle"></i> Sistemas que resisten huracanes (estructuras certificadas)</li>
+          <li><i class="fas fa-check-circle"></i> Incluido en el Programa de Bonos Solares de México</li>
+        </ul>
+
+        <div style="margin-top:32px;">
+          <a href="https://wa.me/529841259968?text=Hola,%20quiero%20cotizar%20paneles%20solares" class="btn btn-accent" target="_blank"><i class="fas fa-solar-panel"></i> Cotizar sistema solar</a>
+        </div>
+      </div>
+
+      <div class="solar-visual reveal reveal-d1">
+        <div class="solar-panel-illustration">
+          <div class="panel-grid">
+            <div class="panel-cell lit"></div><div class="panel-cell lit"></div><div class="panel-cell"></div><div class="panel-cell lit"></div>
+            <div class="panel-cell"></div><div class="panel-cell lit"></div><div class="panel-cell lit"></div><div class="panel-cell"></div>
+            <div class="panel-cell lit"></div><div class="panel-cell"></div><div class="panel-cell lit"></div><div class="panel-cell lit"></div>
+            <div class="panel-cell"></div><div class="panel-cell lit"></div><div class="panel-cell"></div><div class="panel-cell lit"></div>
+          </div>
+          <div class="solar-savings">
+            <span>Ahorro estimado anual:</span>
+            <strong>$24,000 – $80,000 MXN</strong>
+          </div>
+        </div>
+
+        <div class="roi-cards" style="margin-top:16px;">
+          <div class="roi-card"><span class="num">4.7</span><span class="lbl">kWh/m²/día · Q. Roo</span></div>
+          <div class="roi-card"><span class="num">25+</span><span class="lbl">años de vida útil</span></div>
+          <div class="roi-card"><span class="num">3–5</span><span class="lbl">años para recuperar</span></div>
+          <div class="roi-card"><span class="num">100%</span><span class="lbl">deducible ISR año 1</span></div>
+        </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Contact Section -->
-  <section class="contact section" id="contacto">
-    <div class="container">
-      <div class="contact-grid">
-        <div class="contact-info">
-          <h3>Ponte en Contacto</h3>
-          <p>Estamos aquí para ayudarte. Si tienes preguntas sobre nuestros servicios, pólizas o requieres asistencia inmediata, no dudes en contactarnos.</p>
-          <div class="contact-item">
-            <i class="fas fa-map-marker-alt"></i>
-            <div>
-              <h4>Ubicación</h4>
-              <p>Playa del Carmen, Quintana Roo, México</p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <i class="fab fa-whatsapp"></i>
-            <div>
-              <h4>WhatsApp</h4>
-              <p><a href="https://wa.me/529841259968" target="_blank">+52 984 125 9968</a></p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <i class="fas fa-envelope"></i>
-            <div>
-              <h4>Email</h4>
-              <p><a href="mailto:contacto@playabyte.com">contacto@playabyte.com</a></p>
-            </div>
-          </div>
+<!-- PROCESS -->
+<section class="process-section" id="nosotros">
+  <div class="container">
+    <div class="section-eyebrow reveal">Cómo trabajamos</div>
+    <h2 class="section-title-lg reveal reveal-d1" style="margin-bottom:0">Del primer mensaje<br><em>a la instalación terminada.</em></h2>
+    <div class="process-steps">
+      <div class="process-step reveal reveal-d1">
+        <div class="step-num">1</div>
+        <h4>Cotización gratis</h4>
+        <p>Escríbenos por WhatsApp. En menos de 2 horas tienes una cotización clara, sin letras chicas.</p>
+      </div>
+      <div class="process-step reveal reveal-d2">
+        <div class="step-num">2</div>
+        <h4>Diagnóstico en sitio</h4>
+        <p>Visitamos tu negocio, evaluamos necesidades y diseñamos la solución exacta que necesitas.</p>
+      </div>
+      <div class="process-step reveal reveal-d3">
+        <div class="step-num">3</div>
+        <h4>Instalación profesional</h4>
+        <p>Nuestro equipo certificado instala todo con el mínimo impacto en tu operación diaria.</p>
+      </div>
+      <div class="process-step reveal reveal-d3">
+        <div class="step-num">4</div>
+        <h4>Soporte continuo</h4>
+        <p>No desaparecemos. Mantenimiento, actualizaciones y soporte 24/7 para garantizar que todo funcione.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section">
+  <div class="container">
+    <div class="section-eyebrow reveal">Clientes reales</div>
+    <h2 class="section-title-lg reveal reveal-d1">Lo que dicen quienes<br><em>ya trabajan con nosotros.</em></h2>
+    <div class="testi-grid">
+      <div class="testi-card reveal reveal-d1">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Instalaron las cámaras en nuestro beach club en un día. Ahora monitoreamos todo desde el celular. El sistema nunca ha fallado."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">MB</div>
+          <div><div class="testi-name">Martina Beach Club</div><div class="testi-biz">Playa del Carmen, PDC</div></div>
         </div>
-        <div class="contact-form">
-          <form action="#" method="POST">
-            <div class="form-group">
-              <label for="nombre">Nombre Completo</label>
-              <input type="text" id="nombre" name="nombre" required placeholder="Ej. Juan Pérez">
-            </div>
-            <div class="form-group">
-              <label for="email">Correo Electrónico</label>
-              <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com">
-            </div>
-            <div class="form-group">
-              <label for="mensaje">Mensaje</label>
-              <textarea id="mensaje" name="mensaje" required placeholder="¿En qué te podemos ayudar?"></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary form-submit">Enviar Mensaje</button>
-          </form>
+      </div>
+      <div class="testi-card reveal reveal-d2">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Los paneles solares fueron la mejor inversión del año. La factura de CFE bajó un 80%. El equipo de PlayaByte fue muy profesional."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">XH</div>
+          <div><div class="testi-name">Xpu-Ha Beach</div><div class="testi-biz">Xpu-Ha, Riviera Maya</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-d3">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Llevamos 3 años trabajando con ellos. Redes, cámaras, soporte — todo con la misma empresa. No buscamos a nadie más."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">UB</div>
+          <div><div class="testi-name">Beach Club Único</div><div class="testi-biz">Puerto Morelos, Q. Roo</div></div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Footer -->
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <h4>PlayaByte</h4>
-          <p>Soporte tecnológico especializado para negocios y hogares en Playa del Carmen.</p>
-          <div class="social-links">
-            <a href="#"><i class="fab fa-facebook-f"></i></a>
-            <a href="#"><i class="fab fa-instagram"></i></a>
-          </div>
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <h2 class="reveal">¿Listo para proteger<br>y <em>potenciar</em> tu negocio?</h2>
+    <p class="reveal reveal-d1">Sin compromiso. Cotización en menos de 2 horas. Hablamos en español y atendemos toda la Riviera Maya.</p>
+    <div class="cta-btns reveal reveal-d2">
+      <a href="https://wa.me/529841259968?text=Hola%20PlayaByte,%20me%20interesa%20una%20cotización" class="btn btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> Escribir por WhatsApp</a>
+      <a href="tel:+529841259968" class="btn btn-ghost"><i class="fas fa-phone"></i> Llamar ahora</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contacto">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>Habla con nosotros</h3>
+        <p>Atendemos toda la Riviera Maya — Playa del Carmen, Tulum, Cancún, Puerto Morelos, Akumal y más.</p>
+        <div class="contact-item">
+          <i class="fab fa-whatsapp"></i>
+          <div><h4>WhatsApp</h4><p>+52 984 125 9968</p></div>
         </div>
-        <div class="footer-col">
-          <h4>Enlaces Rápidos</h4>
-          <ul class="footer-links">
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#servicios">Servicios</a></li>
-            <li><a href="#planes">Planes</a></li>
-            <li><a href="#nosotros">Nosotros</a></li>
-          </ul>
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div><h4>Cobertura</h4><p>Playa del Carmen y Riviera Maya</p></div>
         </div>
-        <div class="footer-col">
-          <h4>Contacto</h4>
-          <ul class="footer-links">
-            <li><i class="fas fa-phone mr-2"></i> +52 984 125 9968</li>
-            <li><i class="fas fa-envelope mr-2"></i> contacto@playabyte.com</li>
-            <li><i class="fas fa-map-marker-alt mr-2"></i> Playa del Carmen</li>
-          </ul>
+        <div class="contact-item">
+          <i class="fas fa-clock"></i>
+          <div><h4>Horario</h4><p>Lun–Sáb 8am–8pm · Emergencias 24/7</p></div>
         </div>
       </div>
-      <div class="footer-bottom">
-        <p>&copy; 2026 PlayaByte. Todos los derechos reservados.</p>
+      <div class="contact-form reveal reveal-d1">
+        <form>
+          <div class="form-group">
+            <label>Nombre</label>
+            <input type="text" placeholder="Tu nombre completo">
+          </div>
+          <div class="form-group">
+            <label>WhatsApp</label>
+            <input type="tel" placeholder="+52 984 000 0000">
+          </div>
+          <div class="form-group">
+            <label>Servicio de interés</label>
+            <select>
+              <option value="">Selecciona un servicio</option>
+              <option>Cámaras de Seguridad</option>
+              <option>Paneles Solares</option>
+              <option>Instalación Eléctrica</option>
+              <option>Redes e Internet</option>
+              <option>Soporte Técnico</option>
+              <option>Paquete completo</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mensaje (opcional)</label>
+            <textarea placeholder="Cuéntanos sobre tu negocio y lo que necesitas..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-accent" style="width:100%;justify-content:center;">
+            <i class="fas fa-paper-plane"></i> Enviar solicitud
+          </button>
+        </form>
       </div>
     </div>
-  </footer>
+  </div>
+</section>
 
-  <!-- WhatsApp Float -->
-  <a href="https://wa.me/529841259968" class="whatsapp-float" target="_blank" aria-label="Chat en WhatsApp">
-    <i class="fab fa-whatsapp"></i>
-  </a>
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">Playa<span>Byte</span></div>
+        <p>Tecnología, seguridad y energía solar para negocios de la Riviera Maya. Un solo equipo, tres soluciones.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/529841259968" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <ul class="footer-links">
+          <li><a href="#servicios">Cámaras de Seguridad</a></li>
+          <li><a href="#solar">Paneles Solares</a></li>
+          <li><a href="#servicios">Instalación Eléctrica</a></li>
+          <li><a href="#servicios">Redes e Internet</a></li>
+          <li><a href="#servicios">Soporte IT</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul class="footer-links">
+          <li><a href="https://wa.me/529841259968">WhatsApp: +52 984 125 9968</a></li>
+          <li><a href="#contacto">Playa del Carmen, Q. Roo</a></li>
+          <li><a href="#contacto">Cobertura toda Riviera Maya</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PlayaByte · Todos los derechos reservados.</span>
+      <span>Tecnología para la Riviera Maya</span>
+    </div>
+  </div>
+</footer>
 
-  <!-- Script for Mobile Menu -->
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const mobileBtn = document.querySelector('.mobile-menu-btn');
-      const navLinks = document.querySelector('.nav-links');
-      
-      mobileBtn.addEventListener('click', () => {
-        navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
-        navLinks.style.flexDirection = 'column';
-        navLinks.style.position = 'absolute';
-        navLinks.style.top = '70px';
-        navLinks.style.left = '0';
-        navLinks.style.right = '0';
-        navLinks.style.background = 'white';
-        navLinks.style.padding = '20px';
-        navLinks.style.boxShadow = '0 10px 10px rgba(0,0,0,0.1)';
-      });
-    });
-  </script>
-  <!-- Schema Markup LocalBusiness -->
-  <script type="application/ld+json">
+<!-- WhatsApp float -->
+<a href="https://wa.me/529841259968?text=Hola%20PlayaByte,%20me%20interesa%20una%20cotización" class="wa-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+// ── HEADER SCROLL ────────────────────────────────────
+const header = document.getElementById('header');
+window.addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', window.scrollY > 60);
+}, { passive: true });
+
+// ── REVEAL ANIMATIONS ────────────────────────────────
+const revealEls = document.querySelectorAll('.reveal');
+const revealObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+revealEls.forEach(el => revealObs.observe(el));
+
+// ── SCROLL ANIMATION ENGINE ───────────────────────────
+const section    = document.getElementById('scroll-section');
+const progress   = document.getElementById('scrollProgress');
+const hint       = document.getElementById('scrollHint');
+const swLid      = document.getElementById('swLid');
+const swInternals= document.getElementById('swInternals');
+const swBody     = document.getElementById('swBody');
+const stageLabel = document.getElementById('stageLabel');
+
+const stages = [
   {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "PlayaByte",
-    "description": "Instalación de cámaras CCTV, redes empresariales, soporte técnico IT y alarmas en Playa del Carmen y Cancún.",
-    "url": "https://playa-byte-web.vercel.app/",
-    "telephone": "+52-984-125-9968",
-    "email": "contacto@playabyte.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Playa del Carmen",
-      "addressRegion": "Quintana Roo",
-      "addressCountry": "MX"
-    },
-    "geo": { "@type": "GeoCoordinates", "latitude": "20.6296", "longitude": "-87.0739" },
-    "areaServed": ["Playa del Carmen", "Cancún", "Tulum", "Riviera Maya", "Quintana Roo"],
-    "priceRange": "$",
-    "openingHours": "Mo-Fr 09:00-18:00",
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "telephone": "+52-984-125-9968",
-      "contactType": "customer service",
-      "availableLanguage": "Spanish"
-    },
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Servicios PlayaByte",
-      "itemListElement": [
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cámaras de Seguridad CCTV"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Redes Empresariales"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Soporte Técnico IT"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Instalación de Alarmas"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Software CONTPAQi"}}
-      ]
-    }
+    label: 'Infraestructura que protege tu negocio',
+    lid: false, internals: false,
+    chips: [], labels: [],
+    bodyRot: 'rotateX(20deg) rotateY(-15deg)',
+    dotId: 'dot0', stageId: 'stage0'
+  },
+  {
+    label: 'Abriendo el switch — aquí vive la inteligencia',
+    lid: true, internals: false,
+    chips: [], labels: [],
+    bodyRot: 'rotateX(25deg) rotateY(-15deg)',
+    dotId: 'dot1', stageId: 'stage1'
+  },
+  {
+    label: 'CPU y RAM — el cerebro que gestiona tu red',
+    lid: true, internals: true,
+    chips: ['.chip-cpu', '.chip-ram'],
+    labels: ['labelPcb', 'labelCpu'],
+    bodyRot: 'rotateX(30deg) rotateY(-10deg)',
+    dotId: 'dot2', stageId: 'stage2'
+  },
+  {
+    label: 'Módulo de energía — protección contra picos',
+    lid: true, internals: true,
+    chips: ['.chip-cpu', '.chip-ram', '.chip-flash', '.chip-pwr'],
+    labels: ['labelPcb', 'labelCpu', 'labelPwr'],
+    bodyRot: 'rotateX(28deg) rotateY(-18deg)',
+    dotId: 'dot3', stageId: 'stage3'
+  },
+  {
+    label: '24 puertos Gigabit — todo conectado',
+    lid: true, internals: true,
+    chips: ['.chip-cpu', '.chip-ram', '.chip-flash', '.chip-pwr'],
+    labels: ['labelPcb', 'labelCpu', 'labelPwr', 'labelPorts'],
+    bodyRot: 'rotateX(22deg) rotateY(-12deg)',
+    dotId: 'dot4', stageId: 'stage4'
   }
-  </script>
+];
 
+let currentStage = -1;
+
+function applyStage(idx) {
+  if (idx === currentStage) return;
+  currentStage = idx;
+  const s = stages[idx];
+
+  // Label
+  stageLabel.textContent = s.label;
+
+  // Lid
+  swLid.classList.toggle('open', s.lid);
+
+  // Internals
+  setTimeout(() => {
+    swInternals.classList.toggle('visible', s.internals);
+  }, s.lid ? 400 : 0);
+
+  // Body rotation
+  swBody.style.transition = 'transform 1s cubic-bezier(.16,1,.3,1)';
+  swBody.style.transform = s.bodyRot;
+
+  // Chips
+  document.querySelectorAll('.sw-chip').forEach(c => c.classList.remove('visible'));
+  s.chips.forEach(sel => {
+    const el = document.querySelector(sel);
+    if (el) setTimeout(() => el.classList.add('visible'), 600);
+  });
+
+  // Labels
+  document.querySelectorAll('.comp-label').forEach(l => l.classList.remove('visible'));
+  s.labels.forEach(id => {
+    const el = document.getElementById(id);
+    if (el) setTimeout(() => el.classList.add('visible'), 700);
+  });
+
+  // Dots
+  document.querySelectorAll('.stage-dot').forEach(d => d.classList.remove('active'));
+  document.getElementById(s.dotId)?.classList.add('active');
+
+  // Narrative
+  document.querySelectorAll('.narrative-stage').forEach(n => n.classList.remove('active'));
+  document.getElementById(s.stageId)?.classList.add('active');
+}
+
+function onScroll() {
+  const sectionTop = section.offsetTop;
+  const scrolled   = window.scrollY - sectionTop;
+  const range      = section.offsetHeight - window.innerHeight;
+  const pct        = Math.max(0, Math.min(1, scrolled / range));
+
+  // Progress bar
+  progress.style.width = (pct * 100) + '%';
+
+  // Hide hint
+  if (scrolled > 80) hint.classList.add('gone');
+
+  // Stage calculation
+  const stageIdx = Math.min(stages.length - 1, Math.floor(pct * stages.length));
+  applyStage(stageIdx);
+}
+
+window.addEventListener('scroll', onScroll, { passive: true });
+applyStage(0);
+
+// ── SOLAR PANEL ANIMATION ────────────────────────────
+const panelCells = document.querySelectorAll('.panel-cell');
+let litCount = 0;
+function animatePanels() {
+  panelCells.forEach((cell, i) => {
+    setTimeout(() => {
+      cell.classList.toggle('lit');
+    }, i * 120);
+  });
+}
+setInterval(animatePanels, 3000);
+
+// ── FORM SUBMIT ──────────────────────────────────────
+document.querySelector('form')?.addEventListener('submit', e => {
+  e.preventDefault();
+  const name = e.target.querySelector('input[type=text]').value;
+  const phone = e.target.querySelector('input[type=tel]').value;
+  const service = e.target.querySelector('select').value;
+  const msg = encodeURIComponent(`Hola PlayaByte, soy ${name}. Me interesa: ${service}. Mi WhatsApp: ${phone}`);
+  window.open(`https://wa.me/529841259968?text=${msg}`, '_blank');
+});
+</script>
 </body>
 </html>
